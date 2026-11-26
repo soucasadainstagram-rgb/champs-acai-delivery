@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Champs Açaí Lanchonete | Sabor, Energia & Tradição em Campina Grande - PB</title>
+  <meta name="description" content="Champs Açaí Lanchonete LTDA - Açaí cremoso, vitaminas, cremes e lanches em Campina Grande - PB. Empresa Verificada com Situação Ativa desde 01/12/2015. CNPJ: 23.767.362/0001-08." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            acai: {
+              50: '#fbf5ff',
+              100: '#f5e8ff',
+              200: '#ebd2ff',
+              300: '#d9aeff',
+              400: '#c07aff',
+              500: '#a446f8',
+              600: '#8b24e3',
+              700: '#741ac0',
+              800: '#4a1259',
+              900: '#2e0a3c',
+              950: '#1c0426',
+            },
+            tropical: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#fafafa] text-slate-800 font-sans antialiased selection:bg-acai-800 selection:text-white">
+
+  <!-- Toast Notification (Substitui alert()) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Barra Superior Institucional Rápida -->
+  <div class="bg-acai-950 text-acai-100 text-xs py-2 px-4 border-b border-acai-800/60">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-0.5 rounded-full font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          EMPRESA VERIFICADA · SITUAÇÃO ATIVA
+        </span>
+        <span class="hidden md:inline text-acai-200/80">| CNPJ: 23.767.362/0001-08</span>
+      </div>
+      <div class="flex items-center gap-4 text-acai-200/90">
+        <span>Santa Cruz, Campina Grande - PB</span>
+        <span class="hidden sm:inline">•</span>
+        <a href="tel:+5583988574116" class="hover:text-tropical-400 transition-colors font-medium">(83) 98857-4116</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho / Navegação Fixa -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo & Marca -->
+        <a href="#inicio" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-acai-900 via-acai-800 to-acai-700 flex items-center justify-center shadow-md shadow-acai-900/20 group-hover:scale-105 transition-transform">
+            <!-- Ícone SVG Açaí Bowl / Taça -->
+            <svg class="w-6 h-6 text-tropical-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3c2.5 0 4.5 1.5 5 3.5H7C7.5 4.5 9.5 3 12 3z" fill="currentColor" fill-opacity="0.25"/>
+              <path d="M4 9h16a1 1 0 0 1 1 1c0 4.97-4.03 9-9 9s-9-4.03-9-9a1 1 0 0 1 1-1z"/>
+              <path d="M8 21h8"/>
+              <path d="M12 19v2"/>
+              <circle cx="9.5" cy="6.5" r="1" fill="currentColor"/>
+              <circle cx="14.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-lg sm:text-xl tracking-tight text-acai-900">Champs Açaí</span>
+              <span title="Empresa Verificada e Ativa" class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-emerald-100 text-emerald-600">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+                </svg>
+              </span>
+            </div>
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Lanchonete · Desde 2015</p>
+          </div>
+        </a>
+
+        <!-- Links Desktop -->
+        <nav class="hidden lg:flex items-center gap-7">
+          <a href="#inicio" class="text-sm font-semibold text-slate-700 hover:text-acai-800 transition-colors">Início</a>
+          <a href="#sobre" class="text-sm font-semibold text-slate-700 hover:text-acai-800 transition-colors">Sobre</a>
+          <a href="#produtos" class="text-sm font-semibold text-slate-700 hover:text-acai-800 transition-colors">Produtos</a>
+          <a href="#dados-empresa" class="text-sm font-semibold text-slate-700 hover:text-acai-800 transition-colors">Dados da Empresa</a>
+          <a href="#contato" class="text-sm font-semibold text-slate-700 hover:text-acai-800 transition-colors">Contato</a>
+        </nav>
+
+        <!-- Botão CTA WhatsApp & Menu Mobile -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5583988574116?text=Ol%C3%A1%2C%20Champs%20A%C3%A7a%C3%AD%20Lanchonete!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-emerald-600/20 transition-all hover:-translate-y-0.5">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span class="hidden sm:inline">Pedir no WhatsApp</span>
+            <span class="sm:hidden">Pedir</span>
+          </a>
+
+          <!-- Botão Menu Mobile -->
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#inicio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-acai-50 hover:text-acai-900">Início</a>
+      <a href="#sobre" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-acai-50 hover:text-acai-900">Sobre</a>
+      <a href="#produtos" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-acai-50 hover:text-acai-900">Produtos</a>
+      <a href="#dados-empresa" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-acai-50 hover:text-acai-900">Dados da Empresa</a>
+      <a href="#contato" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-acai-50 hover:text-acai-900">Contato</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION & SELO DE VERIFICADO -->
+  <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-acai-950 via-acai-900 to-acai-800 text-white py-16 sm:py-24">
+    <!-- Elementos decorativos de fundo -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-tropical-500/15 blur-3xl"></div>
+      <div class="absolute -bottom-32 -left-24 w-[28rem] h-[28rem] rounded-full bg-emerald-500/15 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Coluna Esquerda: Headline & CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-tropical-400">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <span>Tradição, Cremoso & Irresistível em Campina Grande - PB</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight leading-[1.15]">
+            O verdadeiro sabor do <span class="text-transparent bg-clip-text bg-gradient-to-r from-tropical-400 to-amber-300">Açaí Cremoso</span> com energia e qualidade.
+          </h1>
+
+          <p class="text-base sm:text-lg text-acai-100/90 max-w-2xl leading-relaxed">
+            Na <strong>Champs Açaí Lanchonete</strong>, cada tigela, copo, vitamina e lanche é preparado com ingredientes selecionados, higiene rigorosa e o carinho de quem faz parte da rotina de Campina Grande há mais de uma década.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#produtos"
+               class="inline-flex items-center justify-center gap-2 bg-tropical-500 hover:bg-tropical-400 text-acai-950 font-bold px-6 py-3.5 rounded-2xl shadow-lg shadow-tropical-500/25 transition-all hover:-translate-y-0.5 text-sm sm:text-base">
+              <span>Ver Cardápio Completo</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#dados-empresa"
+               class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-2xl transition-all text-sm sm:text-base">
+              <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span>Verificar Cadastro Oficial</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Card / Selo de Verificado em Destaque -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-2xl border border-emerald-500/30 relative overflow-hidden">
+            <!-- Faixa Superior Verde -->
+            <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-500"></div>
+
+            <div class="flex items-start justify-between gap-4 pb-5 border-b border-slate-100">
+              <div class="flex items-center gap-3.5">
+                <div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 shrink-0 shadow-sm">
+                  <!-- Escudo de Verificação -->
+                  <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    EMPRESA VERIFICADA · SITUAÇÃO CADASTRAL ATIVA
+                  </span>
+                  <h2 class="text-lg font-extrabold text-slate-900 mt-1.5">Champs Açaí Lanchonete</h2>
+                  <p class="text-xs text-slate-500 font-medium">Champs Acai Lanchonete LTDA</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="py-5 space-y-3.5 text-sm">
+              <div class="flex items-center justify-between bg-slate-50 px-3.5 py-2.5 rounded-xl border border-slate-200/70">
+                <span class="text-slate-500 font-medium">CNPJ Oficial</span>
+                <span class="font-bold text-slate-900 font-mono">23.767.362/0001-08</span>
+              </div>
+
+              <div class="flex items-center justify-between bg-slate-50 px-3.5 py-2.5 rounded-xl border border-slate-200/70">
+                <span class="text-slate-500 font-medium">Situação na Receita</span>
+                <span class="inline-flex items-center gap-1 font-bold text-emerald-700">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                  </svg>
+                  ATIVA (Desde 01/12/2015)
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between bg-slate-50 px-3.5 py-2.5 rounded-xl border border-slate-200/70">
+                <span class="text-slate-500 font-medium">Tempo de Atividade</span>
+                <span class="font-bold text-acai-900">10 anos, 11 meses e 25 dias</span>
+              </div>
+
+              <div class="flex items-center justify-between bg-slate-50 px-3.5 py-2.5 rounded-xl border border-slate-200/70">
+                <span class="text-slate-500 font-medium">Localização</span>
+                <span class="font-semibold text-slate-800 text-right">Santa Cruz, Campina Grande - PB</span>
+              </div>
+            </div>
+
+            <div class="pt-2 flex items-center justify-between gap-3">
+              <button type="button" onclick="copyText('23.767.362/0001-08', 'CNPJ copiado com sucesso!')"
+                      class="flex-1 inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs py-2.5 px-3 rounded-xl transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copiar CNPJ</span>
+              </button>
+              <a href="#dados-empresa"
+                 class="flex-1 inline-flex items-center justify-center gap-1.5 bg-acai-900 hover:bg-acai-800 text-white font-semibold text-xs py-2.5 px-3 rounded-xl transition-colors">
+                <span>Ficha Completa</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SEÇÃO SOBRE & PILARES DO NEGÓCIO -->
+  <section id="sobre" class="py-16 sm:py-20 bg-white border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-acai-800 bg-acai-100 px-3 py-1 rounded-full mb-3">
+          Nossa História & Compromisso
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Mais de 10 anos servindo qualidade em Campina Grande
+        </h2>
+        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+          Fundada em <strong>01 de dezembro de 2015</strong> no bairro Santa Cruz, a <strong>Champs Açaí Lanchonete</strong> nasceu com o propósito de oferecer açaí de alta pureza, cremes gelados, vitaminas energéticas e lanches preparados na hora com padrão impecável de higiene e atendimento acolhedor.
+        </p>
+      </div>
+
+      <!-- 4 Pilares -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Pilar 1 -->
+        <div class="bg-[#fafafa] rounded-2xl p-6 border border-slate-200/80 hover:border-acai-300 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-acai-100 text-acai-900 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Açaí Selecionado</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Polpa cremosa, sabor intenso, sem cristais de gelo e acompanhamentos sempre crocantes e fresquinhos.
+          </p>
+        </div>
+
+        <!-- Pilar 2 -->
+        <div class="bg-[#fafafa] rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-300 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Higiene & Segurança</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Boas práticas rigorosas na manipulação de alimentos, frutas higienizadas e insumos de procedência garantida.
+          </p>
+        </div>
+
+        <!-- Pilar 3 -->
+        <div class="bg-[#fafafa] rounded-2xl p-6 border border-slate-200/80 hover:border-tropical-400 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Atendimento Ágil</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Montagem rápida na loja ou pedido prático direto pelo WhatsApp para você matar a vontade sem demora.
+          </p>
+        </div>
+
+        <!-- Pilar 4 -->
+        <div class="bg-[#fafafa] rounded-2xl p-6 border border-slate-200/80 hover:border-acai-300 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-acai-900 text-tropical-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Tradição Consolidada</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Empresa formalizada, matriz ativa desde 2015 na Av. Francisco Lopes de Almeida, referência no Santa Cruz.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SEÇÃO DE PRODUTOS (CARDÁPIO INTERATIVO) -->
+  <section id="produtos" class="py-16 sm:py-24 bg-[#fafafa]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Cabeçalho da Seção -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-acai-800 bg-acai-100 px-3 py-1 rounded-full mb-3">
+            Cardápio Champs Açaí
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Nossos Produtos & Delícias
+          </h2>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+            Escolha sua combinação favorita de açaí, cremes, vitaminas ou lanches e envie seu pedido diretamente para o nosso WhatsApp com um clique.
+          </p>
+        </div>
+
+        <!-- Filtros de Categoria -->
+        <div id="category-filters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="todos" class="filter-btn active bg-acai-900 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            Todos
+          </button>
+          <button type="button" data-filter="acai" class="filter-btn bg-white text-slate-700 hover:bg-acai-50 border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all">
+            Açaí na Tigela / Copo
+          </button>
+          <button type="button" data-filter="cremes" class="filter-btn bg-white text-slate-700 hover:bg-acai-50 border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all">
+            Cremes & Vitaminas
+          </button>
+          <button type="button" data-filter="lanches" class="filter-btn bg-white text-slate-700 hover:bg-acai-50 border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all">
+            Lanches & Salgados
+          </button>
+          <button type="button" data-filter="combos" class="filter-btn bg-white text-slate-700 hover:bg-acai-50 border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all">
+            Combos
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de Produtos (Renderizado via JavaScript com SVG ilustrados + Fallbacks) -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Os cards são inseridos dinamicamente pelo script abaixo -->
+      </div>
+
+      <!-- Aviso de Personalização -->
+      <div class="mt-12 bg-gradient-to-r from-acai-900 to-acai-800 rounded-3xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+        <div class="space-y-1.5 text-center md:text-left">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-tropical-400">Monte do seu jeito</span>
+          <h3 class="text-xl sm:text-2xl font-extrabold">Quer personalizar seus adicionais?</h3>
+          <p class="text-sm text-acai-100/90 max-w-xl">
+            Temos leite em pó, paçoca, granola crocante, banana, morango, kiwi, creme de avelã, leite condensado, calda de chocolate e muito mais!
+          </p>
+        </div>
+        <a href="https://wa.me/5583988574116?text=Ol%C3%A1%2C%20Champs%20A%C3%A7a%C3%AD%20Lanchonete!%20Gostaria%20de%20montar%20um%20a%C3%A7a%C3%AD%20personalizado%20e%20ver%20os%20adicionais%20dispon%C3%ADveis."
+           target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-3.5 rounded-2xl shadow-md transition-all hover:-translate-y-0.5 text-sm">
+          <span>Montar Pedido no WhatsApp</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SEÇÃO COMPLETA DE DADOS CADASTRAIS & SELO OFICIAL -->
+  <section id="dados-empresa" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho Institucional -->
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full mb-3">
+          Transparência & Conformidade Empresarial
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Dados Cadastrais Oficiais
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          Consulte abaixo as informações jurídicas e fiscais completas da <strong>Champs Acai Lanchonete LTDA</strong>, regularmente constituída e ativa em Campina Grande - PB.
+        </p>
+      </div>
+
+      <!-- Banner Destaque do Selo de Verificação Cadastral -->
+      <div class="bg-gradient-to-r from-emerald-50 via-teal-50/70 to-emerald-50 border-2 border-emerald-200 rounded-3xl p-6 sm:p-8 mb-10 shadow-sm">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="flex items-start sm:items-center gap-4">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-emerald-600/20">
+              <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 bg-emerald-600 text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+                Selo de Verificação Cadastral: SITUAÇÃO ATIVA (Desde 01/12/2015)
+              </div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">
+                Champs Acai Lanchonete LTDA
+              </h3>
+              <p class="text-sm text-slate-600 mt-0.5">
+                Registro ativo na Receita Federal e Secretaria de Estado da Fazenda da Paraíba (SEFAZ-PB).
+              </p>
+            </div>
+          </div>
+
+          <!-- Botões de Cópia Rápida do CNPJ -->
+          <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+            <button type="button" onclick="copyText('23.767.362/0001-08', 'CNPJ formatado (23.767.362/0001-08) copiado!')"
+                    class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-600 text-slate-800 hover:text-white border border-emerald-300 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>Copiar CNPJ Formatado</span>
+            </button>
+            <button type="button" onclick="copyText('23767362000108', 'CNPJ numérico (23767362000108) copiado!')"
+                    class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 bg-acai-900 hover:bg-acai-800 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" />
+              </svg>
+              <span>Copiar Apenas Números</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grade Estruturada com TODOS os Dados Cadastrais -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        
+        <!-- Card: CNPJ -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">CNPJ</span>
+          <p class="text-lg font-extrabold text-slate-900 mt-1 font-mono">23.767.362/0001-08</p>
+          <p class="text-xs text-slate-500 mt-1 font-mono">Sem máscara: <strong class="text-slate-700">23767362000108</strong></p>
+        </div>
+
+        <!-- Card: Inscrição Estadual PB -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Inscrição Estadual PB</span>
+          <p class="text-lg font-extrabold text-slate-900 mt-1 font-mono">16.266.785-0</p>
+          <p class="text-xs text-slate-500 mt-1">Cadastro Estadual Paraíba</p>
+        </div>
+
+        <!-- Card: Situação Cadastral -->
+        <div class="bg-emerald-50/60 p-5 rounded-2xl border border-emerald-200">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Situação</span>
+          <div class="flex items-center gap-2 mt-1">
+            <span class="inline-flex items-center gap-1.5 bg-emerald-600 text-white text-sm font-extrabold px-3 py-0.5 rounded-full">
+              <span class="w-2 h-2 rounded-full bg-white"></span>
+              Ativa
+            </span>
+          </div>
+          <p class="text-xs text-emerald-800 mt-1.5 font-medium">Data Situação Cadastral: <strong>01/12/2015</strong></p>
+        </div>
+
+        <!-- Card: Razão Social -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Razão Social</span>
+          <p class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">Champs Acai Lanchonete LTDA</p>
+          <p class="text-xs text-slate-500 mt-1">Denominação empresarial oficial</p>
+        </div>
+
+        <!-- Card: Nome Fantasia -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nome Fantasia</span>
+          <p class="text-base sm:text-lg font-extrabold text-acai-900 mt-1">Champs Acai Lanchonete</p>
+          <p class="text-xs text-slate-500 mt-1">Nome comercial do estabelecimento</p>
+        </div>
+
+        <!-- Card: Tipo -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Tipo</span>
+          <p class="text-lg font-extrabold text-slate-900 mt-1">Matriz</p>
+          <p class="text-xs text-slate-500 mt-1">Unidade sede principal</p>
+        </div>
+
+        <!-- Card: Data da Abertura -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Data da Abertura</span>
+          <p class="text-lg font-extrabold text-slate-900 mt-1">01/12/2015</p>
+          <p class="text-xs font-semibold text-acai-800 mt-1">10 anos, 11 meses e 25 dias</p>
+        </div>
+
+        <!-- Card: Porte -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Porte</span>
+          <p class="text-lg font-extrabold text-slate-900 mt-1">Micro Empresa</p>
+          <p class="text-xs text-slate-500 mt-1">Enquadramento empresarial (ME)</p>
+        </div>
+
+        <!-- Card: Natureza Jurídica & Opção MEI -->
+        <div class="bg-[#fafafa] p-5 rounded-2xl border border-slate-200/90 hover:border-acai-300 transition-colors">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Natureza Jurídica</span>
+          <p class="text-base font-extrabold text-slate-900 mt-1">Sociedade Empresária Limitada</p>
+          <p class="text-xs text-slate-600 mt-1.5">Opção pelo MEI: <strong class="text-slate-900">Não</strong></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SEÇÃO DE LOCALIZAÇÃO, CORRESPONDÊNCIA E CONTATO -->
+  <section id="contato" class="py-16 sm:py-24 bg-[#fafafa] border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-acai-800 bg-acai-100 px-3 py-1 rounded-full mb-3">
+          Onde Estamos & Atendimento
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Localização, Correspondência e Contato
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          Visite nossa loja no bairro Santa Cruz em Campina Grande - PB ou entre em contato diretamente pelos nossos canais oficiais.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Coluna Esquerda: Canais Diretos de Contato -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Card Telefone & WhatsApp -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm">
+            <div class="flex items-center gap-3.5 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Telefone(s) & Pedidos</span>
+                <p class="text-xl font-extrabold text-slate-900 mt-0.5">(83) 98857-4116</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 pt-2">
+              <a href="tel:+5583988574116"
+                 class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-4 rounded-xl transition-all">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                <span>Ligar</span>
+              </a>
+              <a href="https://wa.me/5583988574116?text=Ol%C3%A1%2C%20Champs%20A%C3%A7a%C3%AD%20Lanchonete!" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3 px-4 rounded-xl shadow-sm transition-all">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card E-mail -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm">
+            <div class="flex items-center gap-3.5 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-acai-100 text-acai-900 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">E-mail Institucional</span>
+                <p class="text-sm sm:text-base font-extrabold text-slate-900 mt-0.5 break-all">thiago_joseph12@hotmail.com</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a href="mailto:thiago_joseph12@hotmail.com"
+                 class="flex-1 inline-flex items-center justify-center gap-2 bg-acai-900 hover:bg-acai-800 text-white font-bold text-sm py-3 px-4 rounded-xl transition-all">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span>Enviar E-mail</span>
+              </a>
+              <button type="button" onclick="copyText('thiago_joseph12@hotmail.com', 'E-mail copiado para a área de transferência!')"
+                      class="inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm py-3 px-4 rounded-xl transition-colors">
+                <span>Copiar</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bloco Específico: Endereço para Correspondência -->
+          <div class="bg-acai-950 text-white rounded-3xl p-6 sm:p-7 shadow-md border border-acai-800">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-tropical-400">
+                Para Correspondência
+              </span>
+              <button type="button"
+                      onclick="copyText('Champs Acai Lanchonete Champs Acai Lanchonete LTDA\nAvenida Francisco Lopes de Almeida 200 Loja 07\nSanta Cruz\nCampina Grande PB\n58417-290', 'Endereço de correspondência copiado!')"
+                      class="text-xs bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-lg font-semibold transition-colors">
+                Copiar Etiqueta
+              </button>
+            </div>
+            <address class="not-italic text-sm text-acai-100 leading-relaxed font-medium bg-white/5 p-4 rounded-2xl border border-white/10">
+              Champs Acai Lanchonete Champs Acai Lanchonete LTDA<br />
+              Avenida Francisco Lopes de Almeida 200 Loja 07<br />
+              Santa Cruz<br />
+              Campina Grande PB<br />
+              58417-290
+            </address>
+          </div>
+
+        </div>
+
+        <!-- Coluna Direita: Endereço Detalhado + Mapa / Rota -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-acai-800">Localização Oficial</span>
+                <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">Endereço do Estabelecimento</h3>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Francisco+Lopes+de+Almeida%2C+200%2C+Santa+Cruz%2C+Campina+Grande+-+PB%2C+58417-290"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 bg-tropical-500 hover:bg-tropical-400 text-acai-950 font-extrabold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Abrir no Google Maps</span>
+              </a>
+            </div>
+
+            <!-- Campos Detalhados do Endereço -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 py-6">
+              <div class="bg-[#fafafa] p-4 rounded-2xl border border-slate-200/70 sm:col-span-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Logradouro</span>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5">Avenida Francisco Lopes de Almeida, 200</p>
+              </div>
+
+              <div class="bg-[#fafafa] p-4 rounded-2xl border border-slate-200/70">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Complemento</span>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5">Loja 07</p>
+              </div>
+
+              <div class="bg-[#fafafa] p-4 rounded-2xl border border-slate-200/70">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Bairro</span>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5">Santa Cruz</p>
+              </div>
+
+              <div class="bg-[#fafafa] p-4 rounded-2xl border border-slate-200/70">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">CEP</span>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5 font-mono">58417-290</p>
+              </div>
+
+              <div class="bg-[#fafafa] p-4 rounded-2xl border border-slate-200/70">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Município / Estado</span>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5">Campina Grande · Paraíba</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cartão Visual Estilizado de Mapa / Localização -->
+          <div class="relative rounded-2xl overflow-hidden border border-slate-200 bg-gradient-to-br from-acai-900 via-acai-800 to-slate-900 p-6 text-white">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-tropical-400/20 border border-tropical-400/40 text-tropical-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-base text-white">Fácil acesso no bairro Santa Cruz</h4>
+                  <p class="text-xs sm:text-sm text-acai-100/85 mt-1">
+                    Av. Francisco Lopes de Almeida, 200 — Loja 07 · CEP 58417-290, Campina Grande - PB.
+                  </p>
+                </div>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Francisco+Lopes+de+Almeida%2C+200%2C+Santa+Cruz%2C+Campina+Grande+-+PB%2C+58417-290"
+                 target="_blank" rel="noopener noreferrer"
+                 class="shrink-0 text-xs font-bold bg-white text-acai-950 hover:bg-tropical-400 px-4 py-2.5 rounded-xl transition-colors">
+                Traçar Rota →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. RODAPÉ INSTITUCIONAL -->
+  <footer class="bg-acai-950 text-acai-200 border-t border-acai-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-acai-800/70">
+        
+        <!-- Coluna 1: Marca & Selo -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-acai-800 flex items-center justify-center text-tropical-400">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 9h16a1 1 0 0 1 1 1c0 4.97-4.03 9-9 9s-9-4.03-9-9a1 1 0 0 1 1-1z"/>
+                <path d="M8 21h8M12 19v2"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-white font-extrabold text-lg">Champs Açaí Lanchonete</h3>
+              <p class="text-xs text-acai-300">Champs Acai Lanchonete LTDA</p>
+            </div>
+          </div>
+          <p class="text-sm text-acai-200/80 max-w-md leading-relaxed">
+            Sabor, energia e tradição em Campina Grande - PB desde 01/12/2015. Açaí cremoso, vitaminas, cremes e lanches preparados com qualidade e higiene.
+          </p>
+          <div class="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold px-3 py-1.5 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Empresa Verificada · Situação Cadastral Ativa
+          </div>
+        </div>
+
+        <!-- Coluna 2: Navegação Rápida -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Navegação</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#inicio" class="hover:text-tropical-400 transition-colors">Início</a></li>
+            <li><a href="#sobre" class="hover:text-tropical-400 transition-colors">Sobre Nós</a></li>
+            <li><a href="#produtos" class="hover:text-tropical-400 transition-colors">Cardápio & Produtos</a></li>
+            <li><a href="#dados-empresa" class="hover:text-tropical-400 transition-colors">Dados Cadastrais</a></li>
+            <li><a href="#contato" class="hover:text-tropical-400 transition-colors">Localização & Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: Dados Fiscais & Contato -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Informações Oficiais</h4>
+          <ul class="space-y-2 text-xs text-acai-200/85 leading-relaxed">
+            <li><strong class="text-white">CNPJ:</strong> 23.767.362/0001-08</li>
+            <li><strong class="text-white">Inscrição Estadual PB:</strong> 16.266.785-0</li>
+            <li><strong class="text-white">Abertura:</strong> 01/12/2015 (Matriz)</li>
+            <li><strong class="text-white">Telefone / WhatsApp:</strong> (83) 98857-4116</li>
+            <li><strong class="text-white">E-mail:</strong> thiago_joseph12@hotmail.com</li>
+            <li><strong class="text-white">Endereço:</strong> Av. Francisco Lopes de Almeida, 200, Loja 07, Santa Cruz, Campina Grande - PB, CEP 58417-290</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-acai-300/80">
+        <p>© 2015–2026 <strong>Champs Acai Lanchonete LTDA</strong> (CNPJ 23.767.362/0001-08). Todos os direitos reservados.</p>
+        <p>Campina Grande · Paraíba · Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script de Interatividade, Produtos, Filtros e Notificações -->
+  <script>
+    // Catálogo de Produtos da Champs Açaí Lanchonete
+    const produtos = [
+      {
+        id: 1,
+        categoria: 'acai',
+        categoriaLabel: 'Açaí na Tigela / Copo',
+        nome: 'Açaí Tradicional Champs',
+        tamanhos: '300ml · 500ml · 700ml',
+        preco: 'A partir de R$ 14,00',
+        destaque: 'Mais Pedido',
+        descricao: 'Açaí puro e ultra cremoso acompanhado de banana fatiada, granola crocante, leite em pó e leite condensado.',
+        corFundo: 'from-acai-900 to-acai-700',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <path d="M28 54h64a4 4 0 0 1 4 4c0 19.882-16.118 36-36 36S24 77.882 24 58a4 4 0 0 1 4-4z" fill="#2e0a3c" stroke="#fbbf24" stroke-width="3"/>
+            <path d="M32 54c4-12 15-20 28-20s24 8 28 20H32z" fill="#741ac0"/>
+            <circle cx="48" cy="44" r="6" fill="#f59e0b"/>
+            <circle cx="66" cy="41" r="7" fill="#ef4444"/>
+            <circle cx="74" cy="48" r="5" fill="#fde68a"/>
+            <path d="M44 98h32" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        `
+      },
+      {
+        id: 2,
+        categoria: 'acai',
+        categoriaLabel: 'Açaí na Tigela / Copo',
+        nome: 'Açaí Trufado com Creme de Avelã',
+        tamanhos: '400ml · 500ml · 700ml',
+        preco: 'A partir de R$ 18,00',
+        destaque: 'Especial da Casa',
+        descricao: 'Camadas generosas de açaí cremoso intercaladas com creme de avelã, morangos frescos, paçoca triturada e leite em pó.',
+        corFundo: 'from-purple-950 via-acai-800 to-amber-900',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <path d="M36 36h48l-6 54a6 6 0 0 1-6 5H48a6 6 0 0 1-6-5l-6-54z" fill="#4a1259" stroke="#fbbf24" stroke-width="3"/>
+            <path d="M37 46h46M39 62h42M41 77h38" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M42 36c3-9 10-14 18-14s15 5 18 14" fill="#a446f8"/>
+            <circle cx="60" cy="24" r="5" fill="#ef4444"/>
+          </svg>
+        `
+      },
+      {
+        id: 3,
+        categoria: 'cremes',
+        categoriaLabel: 'Cremes & Vitaminas',
+        nome: 'Vitamina Energética de Açaí',
+        tamanhos: '400ml · 500ml',
+        preco: 'A partir de R$ 13,00',
+        destaque: 'Pré & Pós-Treino',
+        descricao: 'Batida na hora com polpa de açaí selecionada, banana, xarope de guaraná natural, amendoim torrado e leite gelado.',
+        corFundo: 'from-acai-800 to-emerald-900',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <rect x="40" y="34" width="40" height="58" rx="10" fill="#741ac0" stroke="#34d399" stroke-width="3"/>
+            <path d="M36 34h48" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+            <path d="M68 34l10-16" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="54" cy="56" r="4" fill="#fde68a" fill-opacity="0.7"/>
+            <circle cx="66" cy="68" r="3" fill="#fde68a" fill-opacity="0.7"/>
+          </svg>
+        `
+      },
+      {
+        id: 4,
+        categoria: 'cremes',
+        categoriaLabel: 'Cremes & Vitaminas',
+        nome: 'Creme de Cupuaçu & Ninho',
+        tamanhos: '300ml · 500ml',
+        preco: 'A partir de R$ 16,00',
+        destaque: 'Refrescante',
+        descricao: 'Combinação equilibrada do creme artesanal de cupuaçu com mousse de leite Ninho, raspas de chocolate branco e granola.',
+        corFundo: 'from-amber-700 via-acai-800 to-acai-950',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <path d="M30 52h60c0 20-13.4 36-30 36S30 72 30 52z" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+            <path d="M34 52c4-11 14-18 26-18s22 7 26 18H34z" fill="#fbbf24"/>
+            <path d="M45 94h30" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        `
+      },
+      {
+        id: 5,
+        categoria: 'lanches',
+        categoriaLabel: 'Lanches & Salgados',
+        nome: 'Salgados Assados & Sanduíche Natural',
+        tamanhos: 'Unidade · Porção',
+        preco: 'A partir de R$ 8,50',
+        destaque: 'Feito no Dia',
+        descricao: 'Opções leves e saborosas de lanchonete: empadas, esfihas, pastéis de forno e sanduíche natural de frango cremoso.',
+        corFundo: 'from-amber-800 to-orange-950',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <path d="M28 56c0-14 14-24 32-24s32 10 32 24H28z" fill="#f59e0b"/>
+            <rect x="26" y="60" width="68" height="8" rx="4" fill="#10b981"/>
+            <rect x="28" y="72" width="64" height="12" rx="6" fill="#d97706"/>
+          </svg>
+        `
+      },
+      {
+        id: 6,
+        categoria: 'combos',
+        categoriaLabel: 'Combos',
+        nome: 'Combo Duplo Champs (2x Açaí 500ml)',
+        tamanhos: '2 Copos de 500ml',
+        preco: 'R$ 30,00',
+        destaque: 'Economia',
+        descricao: 'Ideal para compartilhar! Dois copos de 500ml com até 4 acompanhamentos cada (banana, morango, paçoca, granola e leite em pó).',
+        corFundo: 'from-acai-950 via-purple-900 to-emerald-900',
+        svgIcon: `
+          <svg class="w-24 h-24 text-white drop-shadow-lg" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="48" fill="white" fill-opacity="0.08"/>
+            <path d="M26 44h28l-4 42H30l-4-42z" fill="#741ac0" stroke="#fbbf24" stroke-width="2.5"/>
+            <path d="M66 44h28l-4 42H70l-4-42z" fill="#8b24e3" stroke="#34d399" stroke-width="2.5"/>
+            <circle cx="40" cy="38" r="6" fill="#f59e0b"/>
+            <circle cx="80" cy="38" r="6" fill="#10b981"/>
+          </svg>
+        `
+      }
+    ];
+
+    const productsGrid = document.getElementById('products-grid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    // Renderizar cards de produtos
+    function renderProducts(filter = 'todos') {
+      const filtrados = filter === 'todos'
+        ? produtos
+        : produtos.filter(item => item.categoria === filter);
+
+      productsGrid.innerHTML = filtrados.map(item => {
+        const mensagemWhatsapp = encodeURIComponent(
+          `Olá, Champs Açaí Lanchonete! Gostaria de pedir: *${item.nome}* (${item.tamanhos}).`
+        );
+        const linkWhatsapp = `https://wa.me/5583988574116?text=${mensagemWhatsapp}`;
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <!-- Ilustração / Banner Superior do Produto -->
+              <div class="relative h-48 bg-gradient-to-br ${item.corFundo} flex items-center justify-center p-6 overflow-hidden">
+                <span class="absolute top-3.5 left-3.5 bg-white/15 backdrop-blur-md border border-white/20 text-white text-[11px] font-bold px-3 py-1 rounded-full">
+                  ${item.categoriaLabel}
+                </span>
+                <span class="absolute top-3.5 right-3.5 bg-tropical-400 text-acai-950 text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-sm">
+                  ${item.destaque}
+                </span>
+                ${item.svgIcon}
+              </div>
+
+              <!-- Conteúdo do Produto -->
+              <div class="p-6">
+                <div class="flex items-center justify-between gap-2 text-xs font-semibold text-acai-800 mb-1.5">
+                  <span>${item.tamanhos}</span>
+                  <span class="text-emerald-700 font-extrabold bg-emerald-50 px-2.5 py-0.5 rounded-lg">${item.preco}</span>
+                </div>
+                <h3 class="text-lg font-extrabold text-slate-900 leading-snug mb-2">
+                  ${item.nome}
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  ${item.descricao}
+                </p>
+              </div>
+            </div>
+
+            <!-- Botão Pedir via WhatsApp -->
+            <div class="px-6 pb-6 pt-2">
+              <a href="${linkWhatsapp}" target="_blank" rel="noopener noreferrer"
+                 class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3 px-4 rounded-2xl shadow-sm shadow-emerald-600/20 transition-all">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>Pedir via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Eventos dos botões de filtro
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-acai-900', 'text-white', 'font-bold', 'shadow-sm');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200', 'font-semibold');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200', 'font-semibold');
+        btn.classList.add('bg-acai-900', 'text-white', 'font-bold', 'shadow-sm');
+
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    // Menu Mobile Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Função de Cópia Segura + Notificação Toast (Sem usar alert())
+    function copyText(text, message) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(message);
+      } catch (err) {
+        showToast('Não foi possível copiar automaticamente.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-2.5 bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl shadow-xl border border-emerald-500/40 transition-all duration-300 translate-y-2 opacity-0';
+      toast.innerHTML = `
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+        <span>${message}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    // Inicializar catálogo ao carregar a página
+    renderProducts('todos');
+  </script>
+</body>
+</html>
